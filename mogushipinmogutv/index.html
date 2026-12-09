@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇视频蘑菇tv视频_蘑菇传媒_蘑菇视频官方品牌站</title>
+<meta name="description" content="蘑菇视频蘑菇tv视频是蘑菇传媒旗下原创短视频与影视内容品牌，专注轻剧情短剧、生活纪录与城市影像创作，提供高清流畅的观看体验与创作者扶持计划。">
+<meta name="keywords" content="蘑菇视频,蘑菇tv视频,蘑菇传媒,短视频,短剧,原创内容,创作者">
+<meta name="author" content="蘑菇传媒">
+<link rel="canonical" href="https://www.mushroom-video.example/">
+<meta property="og:title" content="蘑菇视频蘑菇tv视频_蘑菇传媒_蘑菇视频官方品牌站">
+<meta property="og:description" content="蘑菇视频蘑菇tv视频是蘑菇传媒旗下原创短视频与影视内容品牌，专注轻剧情短剧、生活纪录与城市影像创作。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f5b;
+  --brand-dark:#1d4a3c;
+  --brand-light:#e4f0ea;
+  --accent:#e0842f;
+  --accent-light:#fdf0e2;
+  --ink:#1f2a26;
+  --ink-2:#46554f;
+  --line:#d6e2dc;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(31,42,38,.08);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 5vw}
+@media(min-width:768px){.container{padding:0 32px}}
+section{scroll-margin-top:76px}
+
+/* ---------- Header ---------- */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;min-height:68px;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-dark);
+}
+.logo .dot{
+  width:30px;height:30px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#5fa88c);
+  display:grid;place-items:center;color:#fff;font-size:.8rem;
+  box-shadow:0 4px 10px rgba(47,111,91,.28);
+}
+nav.main-nav ul{display:flex;gap:clamp(10px,2vw,28px);align-items:center}
+nav.main-nav a{
+  font-size:.94rem;color:var(--ink-2);font-weight:500;padding:8px 2px;
+  position:relative;transition:color .2s;
+}
+nav.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:2px;height:2px;width:0;
+  background:var(--accent);transition:width .25s;
+}
+nav.main-nav a:hover::after,nav.main-nav a:focus-visible::after{width:100%}
+nav.main-nav a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+
+.menu-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:8px 12px;font-size:.9rem;
+  cursor:pointer;font-weight:600;
+}
+.menu-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+@media(max-width:767px){
+  .menu-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:68px;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:340px}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:8px 5vw 16px}
+  nav.main-nav a{display:block;padding:12px 6px;border-bottom:1px dashed var(--line)}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  padding:clamp(40px,7vw,84px) 0 clamp(32px,5vw,60px);
+  background:
+    radial-gradient(900px 380px at 88% 8%, #dff0e7 0%, transparent 70%),
+    radial-gradient(700px 340px at 4% 90%, #fdf0e2 0%, transparent 70%);
+}
+.hero-grid{
+  display:grid;gap:clamp(28px,4vw,52px);
+  grid-template-columns:1fr;
+  align-items:center;
+}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.1fr .9fr}}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);
+  line-height:1.28;letter-spacing:.4px;color:var(--brand-dark);
+  margin-bottom:18px;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.6vw,1.08rem);margin-bottom:26px;max-width:36em}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,111,91,.25)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+.hero-visual{position:relative}
+.hero-visual figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;background:#fff;
+}
+.hero-visual figcaption{
+  font-size:.82rem;color:var(--ink-2);padding:10px 6px 2px;text-align:center;
+}
+.hero-badge{
+  position:absolute;right:-6px;bottom:34px;
+  background:var(--accent);color:#fff;border-radius:14px;
+  padding:10px 16px;font-size:.82rem;font-weight:600;line-height:1.4;
+  box-shadow:0 8px 18px rgba(224,132,47,.32);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px;
+}
+.hero-stats div{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 10px;text-align:center;
+}
+.hero-stats b{display:block;color:var(--brand);font-size:clamp(1.05rem,2.4vw,1.35rem)}
+.hero-stats span{font-size:.78rem;color:var(--ink-2)}
+
+/* ---------- Section base ---------- */
+.section{padding:clamp(44px,6vw,76px) 0}
+.section-head{max-width:44em;margin-bottom:clamp(24px,4vw,40px)}
+.section-head h2{
+  font-size:clamp(1.35rem,2.8vw,1.9rem);color:var(--brand-dark);
+  font-weight:800;letter-spacing:.3px;margin-bottom:12px;line-height:1.35;
+}
+.section-head h2::before{
+  content:"";display:inline-block;width:8px;height:8px;border-radius:50%;
+  background:var(--accent);margin-right:12px;vertical-align:middle;
+}
+.section-head p{color:var(--ink-2);font-size:.97rem}
+.alt-bg{background:linear-gradient(180deg,#fff 0%,#f1f8f4 100%)}
+
+/* ---------- About / 品牌介绍 ---------- */
+.about-grid{display:grid;gap:clamp(24px,4vw,44px);grid-template-columns:1fr}
+@media(min-width:900px){.about-grid{grid-template-columns:.95fr 1.05fr;align-items:start}}
+.about-text p{color:var(--ink-2);margin-bottom:16px}
+.about-text p strong{color:var(--brand-dark)}
+.about-points{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:560px){.about-points{grid-template-columns:1fr 1fr}}
+.point-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 18px;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.point-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6c9}
+.point-card h3{font-size:1rem;color:var(--brand-dark);margin-bottom:8px}
+.point-card p{font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- 内容栏目 cards ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:8px 18px;font-size:.88rem;cursor:pointer;
+  font-weight:500;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(47,111,91,.22)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+.card-grid{
+  display:grid;gap:clamp(16px,2.4vw,26px);
+  grid-template-columns:1fr;
+}
+@media(min-width:600px){.card-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.card-grid{grid-template-columns:repeat(3,1fr)}}
+
+.video-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.video-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.video-card figure{position:relative;overflow:hidden;background:#dbe9e2}
+.video-card figure img{
+  width:100%;aspect-ratio:16/10;object-fit:cover;
+  transition:transform .4s ease;
+}
+.video-card:hover figure img{transform:scale(1.05)}
+.tag{
+  position:absolute;left:12px;top:12px;
+  background:rgba(29,74,60,.88);color:#fff;font-size:.72rem;
+  padding:4px 10px;border-radius:999px;font-weight:600;letter-spacing:.5px;
+}
+.card-body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:8px;line-height:1.45}
+.card-body p{font-size:.88rem;color:var(--ink-2);flex:1;margin-bottom:14px}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;font-size:.8rem;color:#6a7a73;border-top:1px dashed var(--line);padding-top:12px;
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:5px 14px;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;font-weight:600;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#b3611a}
+.like-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.fav-btn{
+  background:none;border:none;font-size:1.05rem;cursor:pointer;color:#a8b6b0;
+  transition:transform .2s,color .2s;padding:2px 4px;
+}
+.fav-btn:hover{transform:scale(1.18)}
+.fav-btn.on{color:var(--accent)}
+.fav-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.no-result{
+  display:none;text-align:center;color:var(--ink-2);padding:40px 0;font-size:.95rem;
+}
+.no-result.show{display:block}
+
+/* ---------- 创作者 ---------- */
+.creator-grid{display:grid;gap:clamp(16px,2.4vw,24px);grid-template-columns:1fr}
+@media(min-width:600px){.creator-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.creator-grid{grid-template-columns:repeat(4,1fr)}}
+.creator{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 18px;text-align:center;transition:transform .22s,box-shadow .22s;
+}
+.creator:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.creator img{
+  width:84px;height:84px;border-radius:50%;object-fit:cover;margin:0 auto 14px;
+  border:3px solid var(--brand-light);
+}
+.creator h3{font-size:.98rem;color:var(--brand-dark);margin-bottom:4px}
+.creator .role{font-size:.78rem;color:var(--accent);font-weight:600;margin-bottom:10px}
+.creator p{font-size:.84rem;color:var(--ink-2)}
+
+/* ---------- 时间线 ---------- */
+.timeline{position:relative;padding-left:26px;border-left:2px solid var(--line)}
+.tl-item{position:relative;padding-bottom:30px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-33px;top:6px;width:12px;height:12px;
+  border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.tl-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.tl-item h3{font-size:1rem;color:var(--brand-dark);margin:6px 0 8px}
+.tl-item p{font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:14px;max-width:860px}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:border-color .2s,box-shadow .2s;
+}
+.faq-item:hover{border-color:#bcd6c9}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:18px 20px;font-size:.98rem;font-weight:700;color:var(--brand-dark);
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  font-family:inherit;
+}
+.faq-q::after{
+  content:"+";font-size:1.3rem;color:var(--accent);font-weight:400;
+  transition:transform .25s;flex-shrink:0;
+}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-4px}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+}
+.faq-a p{padding:0 20px 20px;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- 订阅 / CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#3f8a72);
+  border-radius:24px;padding:clamp(28px,5vw,52px);color:#fff;
+  display:grid;gap:24px;grid-template-columns:1fr;align-items:center;
+  box-shadow:0 16px 40px rgba(29,74,60,.22);
+}
+@media(min-width:860px){.cta-band{grid-template-columns:1.1fr .9fr}}
+.cta-band h2{font-size:clamp(1.25rem,2.6vw,1.7rem);margin-bottom:10px;line-height:1.4}
+.cta-band p{font-size:.94rem;opacity:.9}
+.subscribe-form{display:flex;flex-wrap:wrap;gap:10px}
+.subscribe-form input{
+  flex:1;min-width:180px;padding:13px 18px;border-radius:999px;border:none;
+  font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.subscribe-form input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.subscribe-form button{
+  border:none;background:var(--accent);color:#fff;font-weight:700;
+  padding:13px 26px;border-radius:999px;cursor:pointer;font-size:.92rem;
+  font-family:inherit;transition:background .2s,transform .2s;
+}
+.subscribe-form button:hover{background:#c96f1e;transform:translateY(-2px)}
+.form-note{font-size:.8rem;opacity:.82;margin-top:10px;width:100%}
+
+/* ---------- Footer ---------- */
+footer.site-footer{
+  background:#16302a;color:#cdded7;padding:clamp(36px,5vw,60px) 0 28px;
+  margin-top:clamp(40px,6vw,72px);
+}
+.footer-grid{
+  display:grid;gap:28px;grid-template-columns:1fr;
+}
+@media(min-width:700px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
+.footer-grid h3{
+  color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:.5px;
+}
+.footer-grid p,.footer-grid a{font-size:.86rem;color:#a9c3b9;line-height:1.9}
+.footer-grid a:hover{color:#f0b06a}
+.footer-grid ul li{margin-bottom:4px}
+.footer-bottom{
+  margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.8rem;color:#8ba79c;display:flex;flex-wrap:wrap;
+  justify-content:space-between;gap:10px;
+}
+
+/* ---------- Back to top ---------- */
+#backTop{
+  position:fixed;right:18px;bottom:22px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(47,111,91,.35);
+  opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,background .2s;
+}
+#backTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#backTop:hover{background:var(--brand-dark)}
+#backTop:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ---------- Toast ---------- */
+#toast{
+  position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);
+  background:rgba(22,48,42,.94);color:#fff;font-size:.86rem;
+  padding:11px 22px;border-radius:999px;z-index:80;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  white-space:nowrap;max-width:88vw;overflow:hidden;text-overflow:ellipsis;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 复制/分享按钮 ---------- */
+.share-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:8px 18px;font-size:.84rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:7px;font-weight:600;
+  font-family:inherit;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+@media (prefers-reduced-motion: reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="蘑菇视频首页">
+      <span class="dot">M</span>
+      <span>蘑菇视频</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#works">内容栏目</a></li>
+        <li><a href="#creators">创作者</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">蘑菇视频蘑菇tv视频，<em>蘑菇传媒</em>用镜头讲述真实的城市与人间</h1>
+        <p class="lead">蘑菇视频蘑菇tv视频是蘑菇传媒打造的原创视频内容品牌，覆盖轻剧情短剧、生活纪录、城市影像三大方向。我们相信每一段平凡日常都值得被认真拍摄，也相信好内容能让陌生人在屏幕前彼此靠近。</p>
+        <div class="hero-btns">
+          <a href="#works" class="btn btn-primary">浏览内容栏目</a>
+          <a href="#join" class="btn btn-ghost">成为创作者</a>
+        </div>
+        <div class="hero-stats" aria-label="品牌数据概览">
+          <div><b>1,280+</b><span>原创视频</span></div>
+          <div><b>96</b><span>签约创作者</span></div>
+          <div><b>3.6亿</b><span>累计播放</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=880&q=70" alt="蘑菇视频蘑菇tv视频摄制组在城市街头取景拍摄纪录短片的现场" width="880" height="550" loading="eager">
+          <figcaption>蘑菇视频蘑菇tv视频 · 城市影像计划 2026 冬季拍摄现场</figcaption>
+        </figure>
+        <span class="hero-badge">每周三、周六<br>新片准时上线</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 品牌介绍 ===== -->
+  <section class="section alt-bg" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="aboutTitle">关于蘑菇传媒与蘑菇tv视频</h2>
+        <p>从一支三人小队到覆盖内容生产、发行与创作者服务的完整体系，蘑菇传媒始终把「真实、克制、有温度」作为叙事的第一原则。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><strong>蘑菇视频蘑菇tv视频</strong>起步于 2019 年的一次城市影像征集活动。当时团队只是想把镜头对准那些被匆匆路过却从未被看清的街角，没想到第一支纪录短片《巷口的早餐摊》上线后获得了远超预期的回应。此后，<strong>蘑菇传媒</strong>逐渐确立了三条内容主线：以人物为核心的轻剧情短剧、以城市为背景的生活纪录、以手艺与技艺为主题的影像档案。</p>
+          <p>在内容节奏上，蘑菇视频蘑菇tv视频坚持「慢一点」的制作方式。我们不追求一镜到底的爆点，而是愿意为一个真实的表情等待三个小时。团队目前在三个城市设有拍摄小组，拥有独立的后期调色与声音设计流程，所有上线内容都经过两轮内容审核与一次字幕校对。</p>
+          <p>作为内容品牌，蘑菇传媒同样重视创作者生态。我们为签约创作者提供设备借用、拍摄基地、版权咨询与分成结算支持，并定期举办线下看片会，让创作者在真实反馈中调整创作方向。截至 2026 年 12 月，蘑菇视频蘑菇tv视频累计上线原创视频超过 1280 支，签约创作者 96 位。</p>
+        </div>
+        <div class="about-points">
+          <article class="point-card">
+            <h3>真实优先</h3>
+            <p>所有纪录栏目坚持实景拍摄，人物对白保留原声，不添加诱导性旁白。</p>
+          </article>
+          <article class="point-card">
+            <h3>克制叙事</h3>
+            <p>单集控制在 6 至 15 分钟，用细节而非煽情推动故事，让观众有自己的判断空间。</p>
+          </article>
+          <article class="point-card">
+            <h3>创作者友好</h3>
+            <p>透明的分成规则、可查询的播放数据、稳定的结算周期，让创作成为可持续的职业。</p>
+          </article>
+          <article class="point-card">
+            <h3>技术保障</h3>
+            <p>自适应码率与边缘分发，弱网环境下仍保持流畅播放，支持投屏与倍速观看。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 内容栏目 ===== -->
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="worksTitle">内容栏目：蘑菇视频的四个叙事方向</h2>
+        <p>按栏目筛选感兴趣的内容，每一支视频都标注了题材与出品信息，方便你找到喜欢的叙述方式。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="栏目筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="drama">轻剧情短剧</button>
+        <button class="chip" data-filter="doc">生活纪录</button>
+        <button class="chip" data-filter="city">城市影像</button>
+        <button class="chip" data-filter="craft">手艺档案</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="video-card" data-cat="drama">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=640&q=70" alt="蘑菇视频轻剧情短剧《晚班公交》中主角在夜间公交车上望向窗外的剧照" loading="lazy" width="640" height="400">
+            <span class="tag">轻剧情短剧</span>
+          </figure>
+          <div class="card-body">
+            <h3>《晚班公交》第 3 集：末班车上的第七位乘客</h3>
+            <p>一条固定的夜班线路，一位总在同一站上车的乘客。蘑菇tv视频用 11 分钟讲完一次没有对白的相遇。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="428" aria-pressed="false"><span>♡</span> <span class="num">428</span></button>
+              <button class="fav-btn" aria-label="收藏《晚班公交》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="doc">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=70" alt="蘑菇视频生活纪录栏目拍摄的社区食堂里人们围坐用餐的真实场景" loading="lazy" width="640" height="400">
+            <span class="tag">生活纪录</span>
+          </figure>
+          <div class="card-body">
+            <h3>《一天三顿》社区食堂：八元午餐背后的二十双手</h3>
+            <p>蘑菇传媒纪录组跟拍两周，从凌晨四点的备菜到午后收档，还原一份平价午餐的成本与人情。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="612" aria-pressed="false"><span>♡</span> <span class="num">612</span></button>
+              <button class="fav-btn" aria-label="收藏《一天三顿》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="city">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=640&q=70" alt="蘑菇视频城市影像栏目记录的高架桥下晨雾中的城市街道景象" loading="lazy" width="640" height="400">
+            <span class="tag">城市影像</span>
+          </figure>
+          <div class="card-body">
+            <h3>《城市呼吸》清晨五点的桥下世界</h3>
+            <p>当城市尚未醒来，桥洞底下已经有了另一种秩序。蘑菇视频用一组长镜头留住这段短暂的安静。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="356" aria-pressed="false"><span>♡</span> <span class="num">356</span></button>
+              <button class="fav-btn" aria-label="收藏《城市呼吸》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="craft">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=640&q=70" alt="蘑菇传媒手艺档案栏目拍摄的木工师傅在工作台上打磨榫卯构件的手部特写" loading="lazy" width="640" height="400">
+            <span class="tag">手艺档案</span>
+          </figure>
+          <div class="card-body">
+            <h3>《手上的时间》Episode 12：一把榫卯椅的四十六道工序</h3>
+            <p>老师傅不用一颗钉子，蘑菇tv视频完整记录从选料到上蜡的全部流程，也记录他对手艺传承的忧虑。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="503" aria-pressed="false"><span>♡</span> <span class="num">503</span></button>
+              <button class="fav-btn" aria-label="收藏《手上的时间》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="drama">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=640&q=70" alt="蘑菇视频轻剧情短剧《合租公约》中两位主角在客厅谈判的轻松剧照" loading="lazy" width="640" height="400">
+            <span class="tag">轻剧情短剧</span>
+          </figure>
+          <div class="card-body">
+            <h3>《合租公约》全 6 集：两个陌生人如何共用一间厨房</h3>
+            <p>蘑菇传媒 2026 年秋季短剧，用生活化的对白和克制的冲突，讲述一段没有反转的合租关系。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="741" aria-pressed="false"><span>♡</span> <span class="num">741</span></button>
+              <button class="fav-btn" aria-label="收藏《合租公约》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="doc">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=640&q=70" alt="蘑菇视频生活纪录栏目拍摄的深夜便利店里独自整理货架的店员" loading="lazy" width="640" height="400">
+            <span class="tag">生活纪录</span>
+          </figure>
+          <div class="card-body">
+            <h3>《夜行者》便利店十二小时：灯光不熄的岗位</h3>
+            <p>蘑菇视频蘑菇tv视频把镜头放在收银台后方，观察深夜城市里最安静也最忙碌的一平方米。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="389" aria-pressed="false"><span>♡</span> <span class="num">389</span></button>
+              <button class="fav-btn" aria-label="收藏《夜行者》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="city">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=70" alt="蘑菇传媒城市影像栏目拍摄的雨夜电车轨迹与霓虹灯反射的路面" loading="lazy" width="640" height="400">
+            <span class="tag">城市影像</span>
+          </figure>
+          <div class="card-body">
+            <h3>《城市呼吸》雨夜电车：一条线路的四十分钟</h3>
+            <p>蘑菇tv视频不下车、不采访，只是安静地拍完一段完整的雨夜行程，把城市的节奏交还给观众。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="274" aria-pressed="false"><span>♡</span> <span class="num">274</span></button>
+              <button class="fav-btn" aria-label="收藏雨夜电车" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="craft">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=640&q=70" alt="蘑菇视频手艺档案栏目拍摄的陶艺师在拉坯机前塑形陶土的画面" loading="lazy" width="640" height="400">
+            <span class="tag">手艺档案</span>
+          </figure>
+          <div class="card-body">
+            <h3>《手上的时间》Episode 13：柴烧窑边的三次失败</h3>
+            <p>蘑菇传媒跟拍陶艺师三个月，记录三窑失败与一次成功，不回避手艺背后的时间与成本。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="318" aria-pressed="false"><span>♡</span> <span class="num">318</span></button>
+              <button class="fav-btn" aria-label="收藏柴烧窑边的三次失败" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="drama">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="蘑菇视频轻剧情短剧《雨天信号》中主角在窗边看手机的剧照" loading="lazy" width="640" height="400">
+            <span class="tag">轻剧情短剧</span>
+          </figure>
+          <div class="card-body">
+            <h3>《雨天信号》第 1 集：一条未发送成功的消息</h3>
+            <p>蘑菇tv视频新季短剧开篇，用三次重发的消息串联起一段没说出口的关系，全集无配乐。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-likes="556" aria-pressed="false"><span>♡</span> <span class="num">556</span></button>
+              <button class="fav-btn" aria-label="收藏《雨天信号》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">当前筛选下暂无内容，可切换其他栏目查看。</p>
+
+      <div class="share-row" style="margin-top:26px">
+        <button class="mini-btn" id="copyLink">⧉ 复制本页链接</button>
+        <button class="mini-btn" id="shareBtn">↗ 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 创作者 ===== -->
+  <section class="section alt-bg" id="creators" aria-labelledby="creatorsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="creatorsTitle">蘑菇传媒签约创作者</h2>
+        <p>他们来自不同的城市与行业，共同点是愿意为一个细节反复开机。以下为部分签约创作者。</p>
+      </div>
+      <div class="creator-grid">
+        <article class="creator">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="蘑菇视频签约导演林知夏的肖像照片" loading="lazy" width="200" height="200">
+          <h3>林知夏</h3>
+          <div class="role">短剧导演</div>
+          <p>擅长克制的情感表达，代表作《晚班公交》《雨天信号》，主张「少一句台词，多一秒停顿」。</p>
+        </article>
+        <article class="creator">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="蘑菇tv视频纪录摄影师周砚的肖像照片" loading="lazy" width="200" height="200">
+          <h3>周砚</h3>
+          <div class="role">纪录摄影师</div>
+          <p>长期跟拍城市公共空间，喜欢用手持长镜头记录人群流动，负责《城市呼吸》系列的主要拍摄。</p>
+        </article>
+        <article class="creator">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=70" alt="蘑菇传媒内容策划苏棠的肖像照片" loading="lazy" width="200" height="200">
+          <h3>苏棠</h3>
+          <div class="role">内容策划</div>
+          <p>负责选题库与人物访谈，认为好故事往往藏在最普通的职业里，主导《一天三顿》系列策划。</p>
+        </article>
+        <article class="creator">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=70" alt="蘑菇视频声音设计师程岸的肖像照片" loading="lazy" width="200" height="200">
+          <h3>程岸</h3>
+          <div class="role">声音设计</div>
+          <p>为蘑菇tv视频的纪录栏目建立环境声素材库，坚持现场收音，让观众听见真实的城市底噪。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 动态时间线 ===== -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="newsTitle">蘑菇视频蘑菇tv视频近期动态</h2>
+        <p>从制作进展到线下活动，这里记录蘑菇传媒最近发生的真实变化。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>《手上的时间》第二季完成全部拍摄</h3>
+          <p>蘑菇传媒手艺档案栏目第二季共 10 集，走访六个城市的手艺人，涵盖木工、陶艺、制琴与金属锻造。后期调色与声音整理预计 12 月中旬完成，2027 年 1 月起在蘑菇视频蘑菇tv视频陆续上线。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>蘑菇视频第七届创作者看片会完成</h3>
+          <p>本次看片会共放映 9 支投稿作品，其中 3 位创作者现场与蘑菇传媒签署合作意向。看片会设置了 40 分钟的开放式讨论环节，重点交流纪录拍摄中的伦理边界问题。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>播放端完成弱网优化版本更新</h3>
+          <p>蘑菇tv视频播放端升级自适应码率策略，在移动网络波动情况下减少缓冲次数，同时新增倍速记忆与投屏断点续播功能，覆盖网页端与移动端。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-09">2026 年 10 月 09 日</time>
+          <h3>城市影像计划开启冬季征集</h3>
+          <p>蘑菇传媒面向所有创作者征集冬季城市题材作品，主题为「低温下的秩序」，入选作品将获得拍摄设备支持与首页推荐位。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section alt-bg" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">关于蘑菇视频蘑菇tv视频的常见问题</h2>
+        <p>以下是观众与创作者最常提出的问题，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蘑菇视频和蘑菇tv视频是同一个平台吗？</button>
+          <div class="faq-a"><p>是的。蘑菇视频与蘑菇tv视频是蘑菇传媒旗下同一个内容品牌的两种称呼，后者更多用于播放端与移动端场景，内容库、创作者体系与播放记录完全互通。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看蘑菇tv视频需要付费吗？</button>
+          <div class="faq-a"><p>目前蘑菇视频蘑菇tv视频的纪录栏目与城市影像栏目全部免费观看。轻剧情短剧的新季首集免费，后续剧集上线后按集解锁，签约创作者作品按合作协议提供分成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通创作者如何向蘑菇传媒投稿？</button>
+          <div class="faq-a"><p>可在本页「加入我们」区域留下联系方式，或通过官方账号获取投稿邮箱。投稿需要提供作品成片、拍摄说明与版权声明，内容审核周期通常为 10 个工作日。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蘑菇视频的内容审核标准是什么？</button>
+          <div class="faq-a"><p>蘑菇传媒采用两轮审核机制：第一轮核查版权与素材来源，第二轮核查内容表达是否涉及误导、隐私暴露或不当引导。涉及真实人物的作品需提供被拍摄人的知情同意说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放不流畅时可以怎么处理？</button>
+          <div class="faq-a"><p>建议先在播放设置中切换清晰度，或检查网络是否处于弱信号环境。蘑菇tv视频已启用自适应码率，若短时间内多次缓冲，可尝试刷新页面或改用有线网络观看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA / 加入 ===== -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">把你的故事带进蘑菇视频</h2>
+          <p>无论你已经在拍片，还是刚刚拿起相机，蘑菇传媒都愿意为认真创作的人提供设备、场地与发行支持。留下邮箱，我们会把最新的征集信息与合作说明发给你。</p>
+        </div>
+        <form class="subscribe-form" id="subForm" novalidate>
+          <label for="email" class="sr-only" style="position:absolute;left:-9999px">电子邮箱</label>
+          <input type="email" id="email" name="email" placeholder="请输入你的邮箱地址" required>
+          <button type="submit">订阅征集信息</button>
+          <p class="form-note" id="formNote">我们仅用于发送征集与合作信息，不会向第三方提供你的邮箱。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>蘑菇视频 · 蘑菇传媒</h3>
+        <p>蘑菇视频蘑菇tv视频是蘑菇传媒旗下的原创视频内容品牌，专注轻剧情短剧、生活纪录、城市影像与手艺档案四类叙事方向，坚持真实、克制、有温度的表达。</p>
+        <p>商务合作：partner@mushroom-video.example<br>内容投稿：submit@mushroom-video.example</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#works">内容栏目</a></li>
+          <li><a href="#creators">签约创作者</a></li>
+          <li><a href="#news">近期动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#works">轻剧情短剧</a></li>
+          <li><a href="#works">生活纪录</a></li>
+          <li><a href="#works">城市影像</a></li>
+          <li><a href="#works">手艺档案</a></li>
+          <li><a href="#join">创作者合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蘑菇传媒 版权所有 · 蘑菇视频蘑菇tv视频</span>
+      <span>内容为原创或经授权使用，未经许可禁止转载</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蘑菇传媒",
+  "alternateName": "蘑菇视频蘑菇tv视频",
+  "url": "https://www.mushroom-video.example/",
+  "description": "蘑菇视频蘑菇tv视频是蘑菇传媒旗下原创视频内容品牌，专注轻剧情短剧、生活纪录、城市影像与手艺档案。",
+  "foundingDate": "2019",
+  "sameAs": [
+    "https://www.mushroom-video.example/about"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "partner@mushroom-video.example",
+    "contactType": "商务合作"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth < 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* ---------- 栏目筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.video-card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      noResult.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'),10);
+      var numEl = btn.querySelector('.num');
+      numEl.textContent = liked ? base + 1 : base;
+      btn.querySelector('span').textContent = liked ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if(liked) showToast('已记录你的喜欢');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★' : '☆';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入我的收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        answer.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 复制链接 / 分享 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '蘑菇视频蘑菇tv视频 · 蘑菇传媒原创内容', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('已生成分享提示，可复制本页链接发送给朋友');
+    }
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var form = document.getElementById('subForm');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('email');
+    var val = input.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      note.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      note.style.color = '#ffd9b3';
+      input.focus();
+      return;
+    }
+    note.textContent = '订阅成功，我们将在下一次征集开启时通知你。';
+    note.style.color = '#d9f2e6';
+    showToast('订阅成功，感谢关注蘑菇视频');
+    form.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 窗口尺寸变化时重置 FAQ 高度 ---------- */
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+})();
+</script>
+</body>
+</html>
